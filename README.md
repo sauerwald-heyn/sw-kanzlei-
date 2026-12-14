@@ -4,6 +4,7 @@ Website der Kanzlei Sauerwald + Heyn Rechtsanwälte, Gotha.
 ## To-do
 
 - [ ] **Datenschutzerklärung rechtlich prüfen lassen** (`datenschutz.html`, Entwurf ohne Gewähr; u. a. Hosting-Angaben, Speicherfristen, Aufsichtsbehörde)
+- [ ] Datenschutz: Abschnitt zum anwalt.de-Widget prüfen (setzt anwalt.de Cookies? ggf. Einwilligung nötig)
 - [ ] Impressum prüfen lassen (veraltete Verweise auf TDG/BRAGO, doppelte Abschnitte, Schreibweise „Kästel/Kestel“)
 - [ ] Herr Sauerwald: Jahr der Fachanwaltschaft nachtragen (Vita: „Jahr folgt“)
 - [ ] Vor Livegang: `noindex`-Zeile in allen HTML-Dateien entfernen

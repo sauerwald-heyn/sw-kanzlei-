@@ -280,3 +280,8 @@ footer,.facts span,.contact-card .hint,.sheet-sub,.sheet-opt small,.reach-links 
 .rating-slot{width:100%}
 .m-rating{display:none;margin-top:30px}
 @media (max-width:900px){ .d-rating{display:none} .m-rating{display:block} }
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.intro{padding-top:44px}
+.intro .lead{margin:0 auto 28px}
+.hero-photo{margin-top:44px}
+@media (max-width:560px){ .intro{padding-top:32px} .hero-photo{margin-top:32px} }

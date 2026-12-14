@@ -40,3 +40,16 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   if (!location.hash) window.scrollTo(0, 0);
   window.addEventListener('pageshow', function(e){ if (e.persisted && !intern) window.scrollTo(0, 0); });
 })();
+
+// anwalt.de-Bewertungswidget: nur im sichtbaren Platz laden, Breite = Spaltenbreite
+(function(){
+  var slots=[].slice.call(document.querySelectorAll('.rating-slot'));
+  var slot=slots.filter(function(s){return s.offsetParent!==null})[0];
+  if(!slot) return;
+  var w=Math.max(240,Math.floor(slot.clientWidth));
+  var id=slot.dataset.anwId, uid=slot.dataset.anwUid;
+  var box=document.createElement('div'); box.setAttribute('data-anw-widget','11'+uid); slot.appendChild(box);
+  var sc=document.createElement('script'); sc.async=true;
+  sc.src='https://widget.anwalt.de/neueste-anwaltsbewertungen/11/id/'+id+'/maxItems/1/baseColor/a8690b/headerColor/ffffff/width/'+w+'/rounded/1/linksNewWindow/1/disableBorder/0/get.js?uid='+uid+'&v=2';
+  document.body.appendChild(sc);
+})();

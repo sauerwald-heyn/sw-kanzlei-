@@ -275,5 +275,8 @@ footer,.facts span,.contact-card .hint,.sheet-sub,.sheet-opt small,.reach-links 
 }
 .about .quote,.profile .quote{font-size:var(--t-m);line-height:1.4}
 .about .eyebrow,.profile .eyebrow,.card .eyebrow,.legal .eyebrow{font-size:var(--t-label);line-height:var(--lh)}
-.rating-widget{margin:12px 0 30px;max-width:272px}
 .rating-link{display:inline-block;margin-top:10px;font-size:var(--t-s);color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
+.rating{margin-top:28px}
+.rating-slot{width:100%}
+.m-rating{display:none;margin-top:30px}
+@media (max-width:900px){ .d-rating{display:none} .m-rating{display:block} }

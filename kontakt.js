@@ -50,6 +50,6 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   var id=slot.dataset.anwId, uid=slot.dataset.anwUid;
   var box=document.createElement('div'); box.setAttribute('data-anw-widget','11'+uid); slot.appendChild(box);
   var sc=document.createElement('script'); sc.async=true;
-  sc.src='https://widget.anwalt.de/neueste-anwaltsbewertungen/11/id/'+id+'/maxItems/1/baseColor/a8690b/headerColor/ffffff/width/'+w+'/rounded/1/linksNewWindow/1/disableBorder/0/get.js?uid='+uid+'&v=2';
+  sc.src='https://widget.anwalt.de/neueste-anwaltsbewertungen/11/id/'+id+'/maxItems/1/baseColor/ffbc49/headerColor/3b2504/width/'+w+'/rounded/1/linksNewWindow/1/disableBorder/0/get.js?uid='+uid+'&v=2';
   document.body.appendChild(sc);
 })();

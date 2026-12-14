@@ -291,3 +291,4 @@ footer,.facts span,.contact-card .hint,.sheet-sub,.sheet-opt small,.reach-links 
 /* Hausfoto: gleicher Abstand oben und unten */
 .house{margin-top:32px}
 .contact{padding-bottom:32px}
+.hours{font-variant-numeric:tabular-nums}

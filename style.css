@@ -285,3 +285,6 @@ footer,.facts span,.contact-card .hint,.sheet-sub,.sheet-opt small,.reach-links 
 .intro .lead{margin:0 auto 28px}
 .hero-photo{margin-top:44px}
 @media (max-width:560px){ .intro{padding-top:32px} .hero-photo{margin-top:32px} }
+.hero-photo{margin-top:40px}
+.hero-actions{position:relative;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+@media (max-width:560px){ .hero-photo{margin-top:28px} .hero-actions{margin-top:24px} }

@@ -288,3 +288,6 @@ footer,.facts span,.contact-card .hint,.sheet-sub,.sheet-opt small,.reach-links 
 .hero-photo{margin-top:40px}
 .hero-actions{position:relative;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
 @media (max-width:560px){ .hero-photo{margin-top:28px} .hero-actions{margin-top:24px} }
+/* Hausfoto: gleicher Abstand oben und unten */
+.house{margin-top:32px}
+.contact{padding-bottom:32px}

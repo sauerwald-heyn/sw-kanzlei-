@@ -34,13 +34,21 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   window.addEventListener('pageshow', function(e){ if (e.persisted && !intern) window.scrollTo(0, 0); });
 })();
 (function(){
-  var slots=[].slice.call(document.querySelectorAll('.rating-slot'));
-  var slot=slots.filter(function(s){return s.offsetParent!==null})[0];
-  if(!slot) return;
-  var w=Math.max(240,Math.floor(slot.clientWidth));
-  var id=slot.dataset.anwId, uid=slot.dataset.anwUid;
-  var box=document.createElement('div'); box.setAttribute('data-anw-widget','11'+uid); slot.appendChild(box);
-  var sc=document.createElement('script'); sc.async=true;
-  sc.src='https://widget.anwalt.de/neueste-anwaltsbewertungen/11/id/'+id+'/maxItems/1/baseColor/ffbc49/headerColor/3b2504/width/'+w+'/rounded/1/linksNewWindow/1/disableBorder/0/get.js?uid='+uid+'&v=2';
-  document.body.appendChild(sc);
+  document.querySelectorAll('.rating-slot').forEach(function(slot){
+    var ph=document.createElement('div');
+    ph.className='rating-consent';
+    ph.innerHTML=
+      '<p>Hier können Sie aktuelle Mandantenbewertungen von anwalt.de anzeigen lassen. Erst nach Ihrem Klick wird eine Verbindung zu anwalt.de hergestellt; dabei werden u. a. Ihre IP-Adresse und Browserdaten übermittelt. <a href="datenschutz.html#anwalt">Mehr dazu</a></p>'+
+      '<button type="button" class="btn">Bewertungen laden</button>';
+    slot.appendChild(ph);
+    ph.querySelector('button').addEventListener('click',function(){
+      var w=Math.max(240,Math.floor(slot.clientWidth));
+      var id=slot.dataset.anwId, uid=slot.dataset.anwUid;
+      slot.removeChild(ph);
+      var box=document.createElement('div'); box.setAttribute('data-anw-widget','11'+uid); slot.appendChild(box);
+      var sc=document.createElement('script'); sc.async=true;
+      sc.src='https://widget.anwalt.de/neueste-anwaltsbewertungen/11/id/'+id+'/maxItems/1/baseColor/ffbc49/headerColor/3b2504/width/'+w+'/rounded/1/linksNewWindow/1/disableBorder/0/get.js?uid='+uid+'&v=2';
+      document.body.appendChild(sc);
+    });
+  });
 })();

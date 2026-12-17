@@ -1,4 +1,3 @@
-/* "Termin vereinbaren": Auswahlfenster mit Anrufen / E-Mail (wie ein Aktionsmenü) */
 (function(){
   var TEL='+493621700444', TEL_TXT='03621 – 70 04 44', MAIL='info@sauerwald-heyn.de';
   var d=document.createElement('dialog');
@@ -11,16 +10,12 @@
     '<button class="sheet-cancel" type="button">Abbrechen</button>';
   document.body.appendChild(d);
   d.querySelector('.sheet-cancel').onclick=function(){d.close()};
-  d.addEventListener('click',function(e){if(e.target===d)d.close()}); /* Klick daneben schließt */
-  document.querySelectorAll('[data-termin]').forEach(function(b){
+  d.addEventListener('click',function(e){if(e.target===d)d.close()});   document.querySelectorAll('[data-termin]').forEach(function(b){
     b.addEventListener('click',function(e){
-      if(typeof d.showModal!=='function')return; /* sehr alte Browser: normaler Link */
-      e.preventDefault();d.showModal();
+      if(typeof d.showModal!=='function')return;       e.preventDefault();d.showModal();
     });
   });
 })();
-
-// Schalter Verkehrsrecht: Heyn-Kühn / Sauerwald
 document.querySelectorAll('.switch').forEach(sw=>{
   const card=sw.closest('.area');
   sw.addEventListener('click',e=>{
@@ -29,8 +24,6 @@ document.querySelectorAll('.switch').forEach(sw=>{
     card.querySelectorAll('.vk').forEach(p=>p.hidden=p.dataset.p!==b.dataset.p);
   });
 });
-
-// Seite beim Öffnen immer oben starten (nicht an gespeicherter Position/Anker)
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 (function(){
   var intern = document.referrer && document.referrer.indexOf(location.origin) === 0;
@@ -40,8 +33,6 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   if (!location.hash) window.scrollTo(0, 0);
   window.addEventListener('pageshow', function(e){ if (e.persisted && !intern) window.scrollTo(0, 0); });
 })();
-
-// anwalt.de-Bewertungswidget: nur im sichtbaren Platz laden, Breite = Spaltenbreite
 (function(){
   var slots=[].slice.call(document.querySelectorAll('.rating-slot'));
   var slot=slots.filter(function(s){return s.offsetParent!==null})[0];

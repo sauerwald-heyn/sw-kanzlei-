@@ -268,3 +268,8 @@ html.locked body > *:not(#gate){display:none!important}
 #gate input:focus{outline:2px solid var(--gold);outline-offset:1px}
 #gate button{width:100%;font:inherit;font-weight:600;font-size:var(--t-s);padding:12px;border:0;border-radius:999px;background:var(--gold);color:var(--ink);cursor:pointer}
 #gate .err{color:#a33;font-size:var(--t-s)}
+.rating-consent{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:14px;padding:18px 20px}
+.rating-consent p{font-size:var(--t-s);color:var(--muted);margin-bottom:14px;line-height:1.6}
+.rating-consent a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
+.rating-consent .btn{border:0;cursor:pointer;font-family:inherit;padding:11px 24px}
+.legal .kv span{min-width:76px}

@@ -258,16 +258,6 @@ footer,.facts span,.contact-card .hint,.sheet-sub,.sheet-opt small,.reach-links 
 .house{margin-top:32px}
 .contact{padding-bottom:32px}
 .hours{font-variant-numeric:tabular-nums}
-html.locked body > *:not(#gate){display:none!important}
-#gate{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:var(--cream-soft)}
-#gate form{width:min(360px,100%);background:#fff;border-radius:10px;border-top:4px solid var(--gold);box-shadow:0 20px 50px rgba(168,105,11,.15);padding:32px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
-#gate b{font-family:var(--serif);font-weight:normal;font-size:var(--t-m)}
-#gate small{font-family:var(--serif);color:var(--gold);letter-spacing:.4em;font-size:var(--t-label);margin-top:-8px}
-#gate p{color:var(--muted);font-size:var(--t-s);margin:8px 0 4px}
-#gate input{width:100%;font:inherit;padding:11px 16px;border:1px solid var(--line);border-radius:999px;background:var(--cream-soft);color:var(--ink);text-align:center}
-#gate input:focus{outline:2px solid var(--gold);outline-offset:1px}
-#gate button{width:100%;font:inherit;font-weight:600;font-size:var(--t-s);padding:12px;border:0;border-radius:999px;background:var(--gold);color:var(--ink);cursor:pointer}
-#gate .err{color:#a33;font-size:var(--t-s)}
 .rating-consent{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:14px;padding:18px 20px}
 .rating-consent p{font-size:var(--t-s);color:var(--muted);margin-bottom:14px;line-height:1.6}
 .rating-consent a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
